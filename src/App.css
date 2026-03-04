@@ -1,0 +1,75 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --red-400: hsl(0, 100%, 74%);
+  --green-400: hsl(154, 59%, 51%);
+  --purple-700: hsl(248, 32%, 49%);
+  --gray-900: hsl(249, 10%, 26%);
+  --purple-350: hsl(246, 25%, 77%);
+}
+
+body {
+  background-image: url('./assets/bg-intro-mobile.png');
+  background-color: var(--red-400);
+}
+
+@media (min-width: 991px) {
+  body {
+    background-image: url('./assets/bg-intro-desktop.png');
+  }
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-row {
+  flex-direction: row;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-white {
+  color: white;
+}
+
+.mb-15 {
+  margin-bottom: 15px;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+@media (min-width:991px) {
+  .md-flex-row {
+    flex-direction: row;
+  }
+
+  .md-w-50 {
+    width: 50%;
+  }
+}
